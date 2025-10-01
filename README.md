@@ -248,5 +248,3 @@ This project is for educational purposes and is open source.
 - [Helmet.js](https://helmetjs.github.io/)
 
 ---
-
-⭐ Layihə faydalı olsa, star verməyi unutmayın!
